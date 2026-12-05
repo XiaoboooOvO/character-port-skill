@@ -1,0 +1,24 @@
+{
+  "character": "<CHAR>",
+  "source": "<path to source model>",
+  "target": {
+    "avatar_root": "<TARGET_ROOT>",
+    "unity_project": "<UNITY_PROJECT>",
+    "target_probe": "<path to new_target_checklist output>"
+  },
+  "modules": {
+    "outfit": "todo",
+    "special": "todo",
+    "hair": "todo",
+    "eyes": "todo",
+    "shading": "todo"
+  },
+  "phase": {},
+  "deliveries": {},
+  "installed": {},
+  "user_choices": [],
+  "feedback": [],
+  "reviews": [],
+  "stale": [],
+  "benchmark": "<path to target benchmark json>"
+}
