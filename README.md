@@ -101,3 +101,9 @@ git clone https://github.com/XiaoboooOvO/character-port-skill "$HOME/.claude/ski
 - 完整的源 3D 模型（网格、UV、贴图）和目标头像的 FBX 与 Unity 工程。
 - 源模型和头像的使用许可由使用者自负。
 - 人形、骨架可映射到目标、体型差中等。
+
+## 幕后的裁缝们 · Acknowledgements
+
+Re:CoS 诞生于人与 AI 的共同探索。
+
+感谢 [Claude](https://github.com/claude)、[ChatGPT](https://github.com/codex) 与 [Gemini](https://github.com/gemini-code-assist)，共同参与这个项目的探索、设计与迭代。
