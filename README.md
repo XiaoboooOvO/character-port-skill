@@ -1,20 +1,28 @@
-# Re:CoS — REtargeting Character Outfits and Styles via Large Language Models
+# Re:CoS
+
+*REtargeting Character Outfits and Styles via Large Language Models*
 
 **基于大语言模型的三维角色服饰与外观风格重定向框架**
 
-把别的 3D 模型里的角色（衣服、手套、鞋、帽子、头发、眼睛、光影）移植到一个 VRChat 头像上，各模块单独开关，头像的脸、表情、身体网格不换。
+## 在赛博世界里，成为喜欢的角色，也依然是自己。
 
-这是一个给 AI agent 用的 skill：只写做法、思路和参考数字，脚本由使用者的 agent 现场写。
+Re:CoS 是一套面向 AI Agent 的赛博裁缝手册，探索如何让服饰、发型、瞳色与光影风格在不同三维角色模型之间迁移与重组。
 
-## 效果
+你来挑选喜欢的角色，AI 来完成裁剪、适配与试装。
 
-用这套方法把同一个源角色的衣服、头发、眼睛、光影移植到同一个头像上的结果（Unity 里的实拍，原版材质）：
+让来自想象中的装扮，成为赛博世界里的另一种可能。
+
+Re:CoS 目前处于早期预览阶段，以下是一些在 VRChat 中的试装示例。
+
+## 试装展示
+
+第一套装扮：服饰、发型、瞳色与光影的整体适配（Unity 实拍，使用原版材质）。
 
 | 衣服和眼睛 | 头发和衣服背面 | 头发、眼睛、帽子 |
 |---|---|---|
 | ![](images/result_1_front34.jpg) | ![](images/result_1_back34.jpg) | ![](images/result_1_head_front.jpg) |
 
-另一个源角色（网上找的模型，同一个头像）：
+同一 Avatar 的另一套装扮：
 
 | 3/4 前侧 | 背面 |
 |---|---|
