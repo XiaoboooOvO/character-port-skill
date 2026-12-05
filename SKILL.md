@@ -1,9 +1,11 @@
 ---
-name: character-port
+name: re-cos
 description: 把一个角色的 3D 源模型（MMD/PMX 等网上找的模型）的衣服、手套、鞋、帽子、头发、眼睛、光影，移植到一个 VRChat 目标头像上，各模块单独开关，目标的脸网格、表情、身体网格不换。前提：有完整的源模型（网格、UV、贴图）和目标头像的 FBX 与 Unity 工程。只有立绘、要从零建模的不适用。用于"让我的头像 cos 这个角色""把这套衣服/头发/眼睛搬过来"，或对已移植部分报告实测问题（穿模、裂缝、露肤、变形、着色不自然）。离线（Blender）与 Unity 两半分开做，用交付包衔接。
 ---
 
-# character-port：角色移植
+# Re:CoS — REtargeting Character Outfits and Styles via Large Language Models
+
+基于大语言模型的三维角色服饰与外观风格重定向框架
 
 本 skill 给"主 agent"（调度、审核、问使用者的那个）读。它定原则、顺序、分工；做法在 `method/` 各页，参考数字在 `numbers.md`。
 
