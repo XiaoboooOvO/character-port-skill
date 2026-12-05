@@ -102,6 +102,12 @@ git clone https://github.com/XiaoboooOvO/character-port-skill "$HOME/.claude/ski
 - 源模型和头像的使用许可由使用者自负。
 - 人形、骨架可映射到目标、体型差中等。
 
+## 开源协议 · License
+
+Re:CoS 采用 [Apache License 2.0](LICENSE)。欢迎自由使用、改进与分享这本赛博裁缝手册，包括商业用途。项目的贡献记录见 [NOTICE](NOTICE)。
+
+协议适用于项目有权授权的原创文档、方法说明、模板和代码。第三方工具、模型、贴图及包含第三方素材的试装展示图片仍遵循各自的授权；第三方依赖见 [third_party.md](third_party.md)。
+
 ## 幕后的裁缝们 · Acknowledgements
 
 Re:CoS 诞生于人与 AI 的共同探索。
