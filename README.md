@@ -1,4 +1,6 @@
-# character-port
+# Re:CoS — REtargeting Character Outfits and Styles via Large Language Models
+
+**基于大语言模型的三维角色服饰与外观风格重定向框架**
 
 把别的 3D 模型里的角色（衣服、手套、鞋、帽子、头发、眼睛、光影）移植到一个 VRChat 头像上，各模块单独开关，头像的脸、表情、身体网格不换。
 
@@ -81,7 +83,7 @@ flowchart TB
 放进 Claude Code 的 skills 目录：
 
 ```powershell
-git clone https://github.com/XiaoboooOvO/character-port-skill "$HOME/.claude/skills/character-port"
+git clone https://github.com/XiaoboooOvO/character-port-skill "$HOME/.claude/skills/re-cos"
 ```
 
 然后让 agent 读 `SKILL.md`，按 `method/env_setup.md` 装好 Blender、扩展和 Unity MCP。
